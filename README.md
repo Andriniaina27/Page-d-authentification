@@ -1,7 +1,7 @@
 
-  # Créer page d'authentification
+  # Création page d'authentification
 
-  This is a code bundle for Créer page d'authentification. The original project is available at https://www.figma.com/design/xGWWZxLlO8Ddhu93lBL25M/Cr%C3%A9er-page-d-authentification.
+  This is a code bundle for Création page d'authentification. The original project is available at https://www.figma.com/design/xGWWZxLlO8Ddhu93lBL25M/Cr%C3%A9er-page-d-authentification.
 
   ## Running the code
 
